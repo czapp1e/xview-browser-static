@@ -1,0 +1,14 @@
+{
+  "app_name": "XView Browser",
+  "latest_version": "1.0.0",
+  "build_number": 1,
+  "release_date": "2026-11-27",
+  "download_url": "https://czapp1e.github.io/xview-browser-static/",
+  "privacy_policy_url": "https://czapp1e.github.io/xview-browser-static/privacy.html",
+  "release_notes": [
+    "XView 浏览器（XV）第一版正式发布",
+    "开箱内置去广告内容过滤、深色护眼模式、一键网页翻译与桌面版网站记忆",
+    "支持标准个人油猴脚本（.user.js）免翻墙导入、防卡死恢复与一键安全模式",
+    "支持两档面容/指纹硬件隐私锁、多标签智能休眠、锁屏后台听声音与 Chrome 书签一键搬家"
+  ]
+}

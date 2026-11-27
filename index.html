@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XView 浏览器 (XView Browser · XV) — 极简隐私移动浏览器</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #121c30;
+      --text: #eef3ff;
+      --muted: #9eb0d1;
+      --accent: #3b82f6;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: linear-gradient(155deg, #09101d 0%, #0f2146 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.18);
+      color: #93c5fd;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 14px 0 8px;
+      font-size: 32px;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 28px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 24px 0 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    a.btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">XV · v1.0.0 正式发布页</span>
+    <h1>XView 浏览器 · XView Browser</h1>
+    <p class="sub">
+      一款轻快、纯净、零账号零追踪的移动端隐私浏览器。开箱自带广告内容过滤、深色护眼与网页翻译，支持标准个人网页脚本（.user.js）、两档面容/指纹硬件隐私锁与锁屏后台听声音。
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>零账号 · 零追踪</h3>
+        <p>无账号体系、无行为统计、无开屏广告与新闻流。所有书签、历史与脚本 100% 仅保存在您自己的设备本地。</p>
+      </div>
+      <div class="card">
+        <h3>开箱原生增强</h3>
+        <p>单手底部工具抽屉一键开关去广告内容过滤、深色护眼、一键网页翻译与桌面版网站记忆。</p>
+      </div>
+      <div class="card">
+        <h3>个人网页脚本与防卡死</h3>
+        <p>支持标准 .user.js 脚本导入，内置页面卡死检测与一键安全模式，异常脚本不拖垮浏览器。</p>
+      </div>
+      <div class="card">
+        <h3>硬件级两档隐私锁</h3>
+        <p>支持全应用启动锁与无痕专区离开自动模糊上锁，面容/指纹绑定系统安全芯片验证。</p>
+      </div>
+    </div>
+
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">查看隐私政策 / Privacy Policy</a>
+      <a class="btn" href="./version.json">静态版本清单 (version.json)</a>
+      <a class="btn" href="./curated_userscripts_v1.json">精选脚本静态清单</a>
+    </div>
+
+    <footer>
+      XView Browser (XV) · Static Read-Only Release Portal · 本站点为纯静态只读托管页，不收集任何访问者个人数据，不使用任何 Cookie 或第三方统计脚本。
+    </footer>
+  </main>
+</body>
+</html>
